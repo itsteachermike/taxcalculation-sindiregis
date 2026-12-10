@@ -1,0 +1,2162 @@
+[
+ {
+  "codigo": "CRVA0001",
+  "nome": "CRVA BUENO",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral de Porto Alegre (RCPN) - 3ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0002",
+  "nome": "CRVA IPIRANGA",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral de Porto Alegre (RCPN) - 2ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0004",
+  "nome": "CRVA TAQUARA",
+  "municipio": "TAQUARA",
+  "rcpn": "Serviço Notarial e Registral de Taquara (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0005",
+  "nome": "CRVA FARRAPOS",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral de Porto Alegre (RCPN) - 1ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0006",
+  "nome": "CRVA CRISTIANO FISCHER",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral de Porto Alegre (RCPN) - 4ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0007",
+  "nome": "CRVA CANOAS I",
+  "municipio": "CANOAS",
+  "rcpn": "Serviço Registral de Canoas (RCPN) - 2º Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0008",
+  "nome": "CRVA TORRES",
+  "municipio": "TORRES",
+  "rcpn": "Serviço Registral de Torres (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0009",
+  "nome": "CRVA SANTO ANGELO",
+  "municipio": "SANTO ANGELO",
+  "rcpn": "Serviço Registral de Santo Ângelo (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0010",
+  "nome": "CRVA NOVO HAMBURGO I",
+  "municipio": "NOVO HAMBURGO",
+  "rcpn": "Serviço Registral de Novo Hamburgo (RCPN) - 1º Zona",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0011",
+  "nome": "CRVA FARROUPILHA",
+  "municipio": "FARROUPILHA",
+  "rcpn": "Serviço Registral de Farroupilha (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0012",
+  "nome": "CRVA SAO MARCOS",
+  "municipio": "SAO MARCOS",
+  "rcpn": "Serviço Notarial e Registral de São Marcos (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0014",
+  "nome": "CRVA VILA SECA",
+  "municipio": "CAXIAS DO SUL",
+  "rcpn": "Serviço Notarial e Registral de VILA SECA (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0015",
+  "nome": "CRVA NOVO HAMBURGO II",
+  "municipio": "NOVO HAMBURGO",
+  "rcpn": "Serviço Registral de Novo Hamburgo (RCPN) - 2º Zona",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0016",
+  "nome": "CRVA CAXIAS DO SUL",
+  "municipio": "CAXIAS DO SUL",
+  "rcpn": "Serviço Registral de Caxias do Sul (RCPN) - 1ª Zona",
+  "aliquota": 0.04,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0018",
+  "nome": "CRVA PASSO FUNDO",
+  "municipio": "PASSO FUNDO",
+  "rcpn": "Serviço Registral de Passo Fundo (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0019",
+  "nome": "CRVA SANTA ROSA",
+  "municipio": "SANTA ROSA",
+  "rcpn": "Serviço Notarial e Registral de Santa Rosa (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0020",
+  "nome": "CRVA CARAZINHO",
+  "municipio": "CARAZINHO",
+  "rcpn": "Serviço Registral de Carazinho (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0022",
+  "nome": "CRVA SANTA CRUZ",
+  "municipio": "SANTA CRUZ DO SUL",
+  "rcpn": "Serviço Registral de Santa Cruz do Sul (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0024",
+  "nome": "CARTORIO GIOVANNETTI CAMPO BOM",
+  "municipio": "CAMPO BOM",
+  "rcpn": "Serviço Notarial e Registral de Campo Bom (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0025",
+  "nome": "CRVA TAQUARI",
+  "municipio": "TAQUARI",
+  "rcpn": "Serviço Registral de Taquari (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0026",
+  "nome": "CRVA CANOAS II",
+  "municipio": "CANOAS",
+  "rcpn": "Serviço Registral de Canoas (RCPN) - 1º Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0027",
+  "nome": "CRVA BOM PRINCIPIO",
+  "municipio": "BOM PRINCIPIO",
+  "rcpn": "Serviço Notarial e Registral de BOM PRINCÍPIO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0028",
+  "nome": "CRVA MARIANA PIMENTEL",
+  "municipio": "MARIANA PIMENTEL",
+  "rcpn": "Serviço Notarial e Registral de MARIANA PIMENTEL (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0032",
+  "nome": "CRVA AMARAL - RIO GRANDE",
+  "municipio": "RIO GRANDE",
+  "rcpn": "Serviço Registral de Rio Grande (RCPN - 1º Zona, RCPJ, RTD)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0034",
+  "nome": "CRVA SAPUCAIA DO SUL",
+  "municipio": "SAPUCAIA DO SUL",
+  "rcpn": "Serviço Notarial e Registral de Sapucaia do Sul (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0036",
+  "nome": "CRVA SANTA MARIA",
+  "municipio": "SANTA MARIA",
+  "rcpn": "Serviço Registral de Santa Maria (RCPN)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0037",
+  "nome": "CRVA PICINI - SERAFINA CORREA",
+  "municipio": "SERAFINA CORREA",
+  "rcpn": "Serviço Notarial e Registral de SERAFINA CORRÊA (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0039",
+  "nome": "CRVA ELDORADO DO SUL",
+  "municipio": "ELDORADO DO SUL",
+  "rcpn": "Serviço Notarial e Registral de ELDORADO DO SUL (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0040",
+  "nome": "CRVA BOM JESUS",
+  "municipio": "BOM JESUS",
+  "rcpn": "Serviço Registral de Bom Jesus (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0042",
+  "nome": "CRVA HARMONIA",
+  "municipio": "HARMONIA",
+  "rcpn": "Serviço Notarial e Registral de HARMONIA (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0043",
+  "nome": "CRVA OSORIO",
+  "municipio": "OSORIO",
+  "rcpn": "Serviço Notarial e Registral de Osório (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0044",
+  "nome": "CRVA MONTENEGRO",
+  "municipio": "MONTENEGRO",
+  "rcpn": "Serviço Notarial e Registral de Marau (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0045",
+  "nome": "CRVA IGREJINHA",
+  "municipio": "IGREJINHA",
+  "rcpn": "Serviço Registral de Igrejinha (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0046",
+  "nome": "CRVA LOMBA GRANDE",
+  "municipio": "NOVO HAMBURGO",
+  "rcpn": "Serviço Notarial e Registral de LOMBA GRANDE (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0047",
+  "nome": "CRVA DOIS IRMAOS",
+  "municipio": "DOIS IRMAOS",
+  "rcpn": "Serviço Notarial e Registral de Dois Irmãos (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0048",
+  "nome": "CRVA SAO LEOPOLDO",
+  "municipio": "SAO LEOPOLDO",
+  "rcpn": "Serviço Registral de São Leopoldo (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0049",
+  "nome": "CRVA AJURICABA",
+  "municipio": "AJURICABA",
+  "rcpn": "Serviço Notarial e Registral de AJURICABA (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0050",
+  "nome": "CRVA TEUTONIA",
+  "municipio": "TEUTONIA",
+  "rcpn": "Serviço Notarial e Registral de Teutônia (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0052",
+  "nome": "CRVA CRUZ ALTA",
+  "municipio": "CRUZ ALTA",
+  "rcpn": "Serviço Notarial e Registral de Cruz Alta (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0055",
+  "nome": "CRVA GALOPOLIS - CAXIAS DO SUL",
+  "municipio": "CAXIAS DO SUL",
+  "rcpn": "Serviço Notarial e Registral de GALÓPOLIS (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0057",
+  "nome": "CRVA SAO PEDRO DO SUL",
+  "municipio": "SAO PEDRO DO SUL",
+  "rcpn": "Serviço Notarial e Registral de São Pedro do Sul (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0058",
+  "nome": "CRVA BORGHETTI - GARIBALDI",
+  "municipio": "GARIBALDI",
+  "rcpn": "Serviço Notarial e Registral de Palmitinho (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0059",
+  "nome": "CRVA QUARAI",
+  "municipio": "QUARAI",
+  "rcpn": "Serviço Registral de Quaraí (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0060",
+  "nome": "CRVA SANANDUVA",
+  "municipio": "SANANDUVA",
+  "rcpn": "Serviço Notarial e Registral de Sananduva (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0061",
+  "nome": "CRVA GUAIBA",
+  "municipio": "GUAIBA",
+  "rcpn": "Serviço Notarial e Registral de Guaíba (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0062",
+  "nome": "CRVA CAMOBI - SANTA MARIA",
+  "municipio": "SANTA MARIA",
+  "rcpn": "Serviço Notarial e Registral de CAMOBI (TN, RCPN)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0064",
+  "nome": "CRVA SAO LOURENCO",
+  "municipio": "SAO LOURENCO DO SUL",
+  "rcpn": "Serviço Registral de São Lourenço do Sul (RCPN, RI)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0066",
+  "nome": "CRVA ARROIO DO MEIO",
+  "municipio": "ARROIO DO MEIO",
+  "rcpn": "Serviço Registral de Arroio do Meio (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0067",
+  "nome": "CRVA TRES COROAS",
+  "municipio": "TRES COROAS",
+  "rcpn": "Serviço Registral de Três Coroas (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0069",
+  "nome": "CRVA RIO PARDO",
+  "municipio": "RIO PARDO",
+  "rcpn": "Serviço Registral de Rio Pardo (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0070",
+  "nome": "CRVA URUGUAIANA",
+  "municipio": "URUGUAIANA",
+  "rcpn": "Serviço Registral de Uruguaiana (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0071",
+  "nome": "CRVA LAGOA VERMELHA",
+  "municipio": "LAGOA VERMELHA",
+  "rcpn": "Serviço Registral de Lagoa Vermelha (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0072",
+  "nome": "CRVA GRAMADO",
+  "municipio": "GRAMADO",
+  "rcpn": "Serviço Notarial e Registral de Gramado (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0074",
+  "nome": "CRVA TRES PASSOS",
+  "municipio": "TRES PASSOS",
+  "rcpn": "Serviço Notarial e Registral de Três Passos (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0075",
+  "nome": "CRVA PANAMBI",
+  "municipio": "PANAMBI",
+  "rcpn": "Serviço Notarial e Registral de Panambi (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0076",
+  "nome": "CRVA ROSARIO DO SUL",
+  "municipio": "ROSARIO DO SUL",
+  "rcpn": "Serviço Registral de Rosário do Sul (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0078",
+  "nome": "CRVA BARNABE - GRAVATAI",
+  "municipio": "GRAVATAI",
+  "rcpn": "Serviço Notarial e Registral de BARNABÉ (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0080",
+  "nome": "CRVA SOLEDADE",
+  "municipio": "SOLEDADE",
+  "rcpn": "Serviço Registral de Soledade (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0081",
+  "nome": "CRVA VACARIA",
+  "municipio": "VACARIA",
+  "rcpn": "Serviço Registral de Vacaria (RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0082",
+  "nome": "CRVA SAO LUIZ GONZAGA",
+  "municipio": "SAO LUIZ GONZAGA",
+  "rcpn": "Serviço Registral de São Luiz Gonzaga (RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0084",
+  "nome": "CRVA TRES DE MAIO",
+  "municipio": "TRES DE MAIO",
+  "rcpn": "Serviço Notarial e Registral de Três de Maio (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0085",
+  "nome": "CRVA HORIZONTINA",
+  "municipio": "HORIZONTINA",
+  "rcpn": "Serviço Notarial e Registral de Horizontina (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0086",
+  "nome": "CRVA RELVADO",
+  "municipio": "RELVADO",
+  "rcpn": "Serviço Notarial e Registral de RELVADO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0087",
+  "nome": "CRVA ANA RECH",
+  "municipio": "CAXIAS DO SUL",
+  "rcpn": "Serviço Notarial e Registral de ANA RECH (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0088",
+  "nome": "CRVA IMBE",
+  "municipio": "IMBE",
+  "rcpn": "Serviço Notarial e Registral de IMBÉ (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0089",
+  "nome": "CRVA CRISSIUMAL",
+  "municipio": "CRISSIUMAL",
+  "rcpn": "Serviço Notarial e Registral de Crissiumal (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0091",
+  "nome": "CRVA PALMEIRA DAS MISSOES",
+  "municipio": "PALMEIRA DAS MISSOES",
+  "rcpn": "Serviço Notarial e Registral de Palmeira das Missões (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0092",
+  "nome": "CRVA RONDA ALTA",
+  "municipio": "RONDA ALTA",
+  "rcpn": "Serviço Registral de Ronda Alta (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0093",
+  "nome": "CRVA CASCA",
+  "municipio": "CASCA",
+  "rcpn": "Serviço Registral de Casca (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0094",
+  "nome": "CRVA PAVERAMA",
+  "municipio": "PAVERAMA",
+  "rcpn": "Serviço Notarial e Registral de PAVERAMA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0095",
+  "nome": "CRVA BOA VISTA BURICA",
+  "municipio": "BOA VISTA DO BURICA",
+  "rcpn": "Serviço Notarial e Registral BOA VISTA DO BURICÁ (TP, RCPN, RCPJ, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0104",
+  "nome": "CRVA PICADA CAFE",
+  "municipio": "PICADA CAFE",
+  "rcpn": "Serviço Notarial e Registral de PICADA CAFÉ (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0108",
+  "nome": "CRVA GIRUA",
+  "municipio": "GIRUA",
+  "rcpn": "Serviço Notarial e Registral de Giruá (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0109",
+  "nome": "CRVA SAO MIGUEL DAS MISSOES",
+  "municipio": "SAO MIGUEL DAS MISSOES",
+  "rcpn": "Serviço Registral de SÃO MIGUEL DAS MISSÕES (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0110",
+  "nome": "CRVA SANTANA DO LIVRAMENTO",
+  "municipio": "SANT'ANA DO LIVRAMENTO",
+  "rcpn": "Serviço Notarial e Registral de Samtana do Livramento (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0112",
+  "nome": "CRVA DOM PEDRITO",
+  "municipio": "DOM PEDRITO",
+  "rcpn": "Serviço Notarial e Registral de Dom Pedrito (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0114",
+  "nome": "CRVA GRAVATAI",
+  "municipio": "GRAVATAI",
+  "rcpn": "Serviço Notarial e Registral de Gravataí (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0116",
+  "nome": "CRVA UBERTI - ANTONIO PRADO",
+  "municipio": "ANTONIO PRADO",
+  "rcpn": "Serviço Notarial e Registral de Antônio Prado (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0117",
+  "nome": "CRVA FAGUNDES VARELA",
+  "municipio": "FAGUNDES VARELA",
+  "rcpn": "Serviço Notarial e Registral de FAGUNDES VARELA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0119",
+  "nome": "CRVA SAO SEPE",
+  "municipio": "SAO SEPE",
+  "rcpn": "Serviço Registral de São Sepé (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0120",
+  "nome": "CRVA SAO SEBASTIAO DO CAI",
+  "municipio": "SAO SEBASTIAO DO CAI",
+  "rcpn": "Serviço Registral de São Sebastião do Caí (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0121",
+  "nome": "CRVA LAJEADO",
+  "municipio": "LAJEADO",
+  "rcpn": "Serviço Registral de Lajeado (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0122",
+  "nome": "CRVA AGUDO",
+  "municipio": "AGUDO",
+  "rcpn": "Serviço Registral de Agudo (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0123",
+  "nome": "CRVA PLANALTO",
+  "municipio": "PLANALTO",
+  "rcpn": "Serviço Notarial e Registral de Planalto (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0125",
+  "nome": "CRVA SARANDI",
+  "municipio": "SARANDI",
+  "rcpn": "Serviço Notarial e Registral de Sarandi (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0129",
+  "nome": "CRVA CERRO LARGO",
+  "municipio": "CERRO LARGO",
+  "rcpn": "Serviço Notarial e Registral de Cerro Largo (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0130",
+  "nome": "CRVA CHIAPETTA",
+  "municipio": "CHIAPETTA",
+  "rcpn": "Serviço Not. e Reg. de CHIAPETTA (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0132",
+  "nome": "CRVA SANTO CRISTO",
+  "municipio": "SANTO CRISTO",
+  "rcpn": "Serviço Notarial e Registral de Santo Cristo (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0133",
+  "nome": "CRVA PEDRO OSORIO",
+  "municipio": "PEDRO OSORIO",
+  "rcpn": "Serviço Notarial e Registral de Pedro Osório (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0135",
+  "nome": "CRVA CANGUCU",
+  "municipio": "CANGUCU",
+  "rcpn": "Serviço Registral de Canguçu (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0136",
+  "nome": "CRVA NOVA SANTA RITA",
+  "municipio": "NOVA SANTA RITA",
+  "rcpn": "Serviço Not. e Registral de Nova Santa Rita (TN, TP, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0137",
+  "nome": "CRVA MARAU",
+  "municipio": "MARAU",
+  "rcpn": "Serviço Notarial e Registral de Marau (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0140",
+  "nome": "CRVA CONSTANTINA",
+  "municipio": "CONSTANTINA",
+  "rcpn": "Serviço Notarial e Registral de Constantina (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0141",
+  "nome": "CRVA IVOTI",
+  "municipio": "IVOTI",
+  "rcpn": "Serviço Registral de Ivoti (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0143",
+  "nome": "CRVA VIAMOPOLIS",
+  "municipio": "VIAMAO",
+  "rcpn": "Serviço Notarial e Registral de PASSO DO SABÃO E VIAMÓPOLIS (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0145",
+  "nome": "CRVA CHARQUEADAS",
+  "municipio": "CHARQUEADAS",
+  "rcpn": "Serviço Notarial e Registral de CHARQUEADAS (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0147",
+  "nome": "CRVA FONTOURA XAVIER",
+  "municipio": "FONTOURA XAVIER",
+  "rcpn": "Serviço Registral de FONTOURA XAVIER (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0150",
+  "nome": "CRVA CERRO GRANDE DO SUL",
+  "municipio": "CERRO GRANDE DO SUL",
+  "rcpn": "Serviço Notarial e Registral de CERRO GRANDE DO SUL (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0151",
+  "nome": "CRVA SAO JOSE DO NORTE",
+  "municipio": "SAO JOSE DO NORTE",
+  "rcpn": "Serviço Notarial e Registral de São José do Norte (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0152",
+  "nome": "CRVA FELIZ",
+  "municipio": "FELIZ",
+  "rcpn": "Serviço Notarial e Registral de Feliz (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0153",
+  "nome": "CRVA HUMAITA",
+  "municipio": "HUMAITA",
+  "rcpn": "Serviço Notarial e Registral de HUMAITÁ (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0154",
+  "nome": "CRVA ENCANTADO",
+  "municipio": "ENCANTADO",
+  "rcpn": "Serviço Registral de Encantado (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0156",
+  "nome": "CRVA ERECHIM",
+  "municipio": "ERECHIM",
+  "rcpn": "Serviço Registral (RCPN) - 1ª Zona",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0157",
+  "nome": "CRVA ESTEIO",
+  "municipio": "ESTEIO",
+  "rcpn": "Serviço Notarial e Registral de Esteio (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0158",
+  "nome": "CRVA IBIRAIARAS",
+  "municipio": "IBIRAIARAS",
+  "rcpn": "Serviço Notarial e Registral de IBIRAIARAS (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0160",
+  "nome": "CRVA PORTO XAVIER",
+  "municipio": "PORTO XAVIER",
+  "rcpn": "Serviço Notarial e Registral de Porto Xavier (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0161",
+  "nome": "CRVA MIRAGUAIA",
+  "municipio": "SANTO ANTONIO DA PATRULHA",
+  "rcpn": "Serviço Notarial e Registral de MIRAGUAIA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0163",
+  "nome": "CRVA ARVOREZINHA",
+  "municipio": "ARVOREZINHA",
+  "rcpn": "Serviço Notarial e Registral de Arvorezinha (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0164",
+  "nome": "CRVA RESTINGA SECA",
+  "municipio": "RESTINGA SECA",
+  "rcpn": "Serviço Notarial e Registral de Restinga Seca (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0165",
+  "nome": "CRVA ROLANTE",
+  "municipio": "ROLANTE",
+  "rcpn": "Serviço Notarial e Registral de ROLANTE (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0167",
+  "nome": "CRVA CIRIACO",
+  "municipio": "CIRIACO",
+  "rcpn": "Serviço Registral de CIRÍACO (RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0169",
+  "nome": "CRVA ARROIO DO TIGRE",
+  "municipio": "ARROIO DO TIGRE",
+  "rcpn": "Serviço Notarial e Registral de Arroio do Tigre (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0171",
+  "nome": "POSTO AVANCADO CANELA",
+  "municipio": "CANELA",
+  "rcpn": "Serviço Notarial e Registral de Canela (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0172",
+  "nome": "POSTO AVANCADO NOVA PETROPOLIS",
+  "municipio": "NOVA PETROPOLIS",
+  "rcpn": "Serviço Notarial e Registral de Nova Petrópolis (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0173",
+  "nome": "POSTO AVANCADO SAPIRANGA",
+  "municipio": "SAPIRANGA",
+  "rcpn": "Serviço Notarial e Registral de Sapiranga (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0177",
+  "nome": "POSTO AVANCADO ESTANCIA VELHA",
+  "municipio": "ESTANCIA VELHA",
+  "rcpn": "Serviço Notarial e Registral de Estância Velha (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0178",
+  "nome": "POSTO AVANCADO ESPUMOSO",
+  "municipio": "ESPUMOSO",
+  "rcpn": "Serviço Notarial e Registral de Espumoso (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0179",
+  "nome": "POSTO AVANCADO CACHOEIRINHA",
+  "municipio": "CACHOEIRINHA",
+  "rcpn": "1o Serviço Notarial e Registral de Cachoeirinha (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0180",
+  "nome": "POSTO AVANCADO CAPAO DA CANOA",
+  "municipio": "CAPAO DA CANOA",
+  "rcpn": "Serviço Notarial e Registral de Capão da Canoa (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0185",
+  "nome": "POSTO AVANCADO VERANOPOLIS",
+  "municipio": "VERANOPOLIS",
+  "rcpn": "Serviço Registral de Veranópolis (RCPN, RI)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0187",
+  "nome": "CRVA GAURAMA",
+  "municipio": "GAURAMA",
+  "rcpn": "Serviço Notarial e Registral de Gaurama (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0190",
+  "nome": "CRVA ENTRE IJUIS",
+  "municipio": "ENTRE-IJUIS",
+  "rcpn": "Serviço Registral de ENTRE IJUÍS (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0191",
+  "nome": "CRVA FLORES DA CUNHA",
+  "municipio": "FLORES DA CUNHA",
+  "rcpn": "Serviço Notarial e Registral de Flores da Cunha (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0193",
+  "nome": "CRVA PALMARES DO SUL",
+  "municipio": "PALMARES DO SUL",
+  "rcpn": "Serviço Registral de Palmares do Sul (RI, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0197",
+  "nome": "POSTO AVANCADO JAGUARI",
+  "municipio": "JAGUARI",
+  "rcpn": "Serviço Notarial e Registral de Jaguari (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0200",
+  "nome": "CRVA MANOEL VIANA",
+  "municipio": "MANOEL VIANA",
+  "rcpn": "Serviço Notarial e Registral de MANOEL VIANA (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0201",
+  "nome": "CRVA ARROIO GRANDE",
+  "municipio": "ARROIO GRANDE",
+  "rcpn": "Serviço Registral de Arroio Grande (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0209",
+  "nome": "CRVA NOVA BASSANO",
+  "municipio": "NOVA BASSANO",
+  "rcpn": "Serviço Registral de NOVA BASSANO (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0211",
+  "nome": "POSTO AVANCADO VERA CRUZ",
+  "municipio": "VERA CRUZ",
+  "rcpn": "Serviço Registral de Vera Cruz (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0216",
+  "nome": "CRVA BOQUEIRAO DO LEAO",
+  "municipio": "BOQUEIRAO DO LEAO",
+  "rcpn": "Serviço Notarial e Registral de BOQUEIRÃO DO LEÃO (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0218",
+  "nome": "POSTO AVANCADO NOVA PRATA",
+  "municipio": "NOVA PRATA",
+  "rcpn": "Serviço Registral de Nova Prata (RCPN, RI)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0220",
+  "nome": "CRVA BOM RETIRO DO SUL",
+  "municipio": "BOM RETIRO DO SUL",
+  "rcpn": "Serviço Notarial e Registral de BOM RETIRO DO SUL (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0222",
+  "nome": "CRVA FAXINAL DO SOTURNO",
+  "municipio": "FAXINAL DO SOTURNO",
+  "rcpn": "Serviço Notarial e Registral de Faxinal do Soturno (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0223",
+  "nome": "CRVA DUNAS PELOTAS",
+  "municipio": "PELOTAS",
+  "rcpn": "Serviço Notarial e Registral de DUNAS (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0226",
+  "nome": "CRVA DOM FELICIANO",
+  "municipio": "DOM FELICIANO",
+  "rcpn": "Serviço Notarial e Registral de DOM FELICIANO (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0227",
+  "nome": "CRVA ZONA SUL",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral de Porto Alegre (RCPN) - 5ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0229",
+  "nome": "CRVA TAPEJARA",
+  "municipio": "TAPEJARA",
+  "rcpn": "Serviço Notarial e Registral de Tapejara (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0231",
+  "nome": "CRVA TIRADENTES DO SUL",
+  "municipio": "TIRADENTES DO SUL",
+  "rcpn": "Serviço Notarial e Registral de TIRADENTES DO SUL (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0233",
+  "nome": "CRVA PORTO LUCENA",
+  "municipio": "PORTO LUCENA",
+  "rcpn": "Serviço Notarial e Registral de PORTO LUCENA (TP, RCPN, RCPJ, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0236",
+  "nome": "CRVA DOIS LAJEADOS",
+  "municipio": "DOIS LAJEADOS",
+  "rcpn": "Serviço Notarial e Registral de DOIS LAJEADOS (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0238",
+  "nome": "CRVA ALECRIM",
+  "municipio": "ALECRIM",
+  "rcpn": "Serviço Notarial e Registral de ALECRIM (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0240",
+  "nome": "POSTO AVANCADO PIRATINI",
+  "municipio": "PIRATINI",
+  "rcpn": "Serviço Registral de Piratini (RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0242",
+  "nome": "CRVA INDEPENDENCIA",
+  "municipio": "INDEPENDENCIA",
+  "rcpn": "Serviço Registral de INDEPENDÊNCIA (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0243",
+  "nome": "CRVA VILA NOVA DO SUL",
+  "municipio": "VILA NOVA DO SUL",
+  "rcpn": "Serviço Notarial e Registral de VILA NOVA DO SUL  (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0250",
+  "nome": "CRVA MUCUM",
+  "municipio": "MUCUM",
+  "rcpn": "Serviço Notarial e Registral de MUÇUM (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0252",
+  "nome": "CRVA MARQUES DE SOUZA",
+  "municipio": "MARQUES DE SOUZA",
+  "rcpn": "Serviço Notarial e Registral de MARQUES DE SOUZA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0253",
+  "nome": "CRVA PELOTAS",
+  "municipio": "PELOTAS",
+  "rcpn": "Serviço Registral de Pelotas (RCPN) - 1º Zona",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0254",
+  "nome": "CRVA SANTA VITORIA DO PALMAR",
+  "municipio": "SANTA VITORIA DO PALMAR",
+  "rcpn": "Serviço Registral de Santa Vitória do Palmar (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0255",
+  "nome": "CRVA CACHOEIRA DO SUL",
+  "municipio": "CACHOEIRA DO SUL",
+  "rcpn": "Serviço Registral de Cachoeira do Sul (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0256",
+  "nome": "CRVA 0256 - RIO GRANDE",
+  "municipio": "RIO GRANDE",
+  "rcpn": "Serviço Registral de Rio Grande (RCPN - 2ª Zona, RCPJ, RTD)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0257",
+  "nome": "CRVA JAGUARAO",
+  "municipio": "JAGUARAO",
+  "rcpn": "Serviço Registral de Jaguarão (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0258",
+  "nome": "CRVA JULIO DE CASTILHOS",
+  "municipio": "JULIO DE CASTILHOS",
+  "rcpn": "Serviço Notarial e Registral de Júlio de Castilhos (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0259",
+  "nome": "CRVA CENTRAL",
+  "municipio": "PELOTAS",
+  "rcpn": "Serviço Registral de Pelotas (RCPN) - 2º Zona",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0260",
+  "nome": "CRVA BENTO GONCALVES",
+  "municipio": "BENTO GONCALVES",
+  "rcpn": "Serviço Registral de Bento Gonçalves (RCPN)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0261",
+  "nome": "CRVA IBIRUBA",
+  "municipio": "IBIRUBA",
+  "rcpn": "Serviço Notarial e Registral de Ibirubá (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0262",
+  "nome": "CRVA JAQUIRANA",
+  "municipio": "JAQUIRANA",
+  "rcpn": "Serviço Notarial e Registral de JAQUIRANA (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0263",
+  "nome": "CRVA ITAQUI",
+  "municipio": "ITAQUI",
+  "rcpn": "Serviço Notarial e Registral de Itaqui (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0266",
+  "nome": "CRVA PINHEIRO MACHADO",
+  "municipio": "PINHEIRO MACHADO",
+  "rcpn": "Serviço Notarial e Registral de Pinheiro Machado (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0267",
+  "nome": "CRVA CAIBATE",
+  "municipio": "CAIBATE",
+  "rcpn": "Serviço Notarial e Registral de CAIBATÉ (TP, RCPN, RCPJ, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0268",
+  "nome": "CRVA DAVID CANABARRO",
+  "municipio": "DAVID CANABARRO",
+  "rcpn": "Serviço Notarial e Registral de DAVID CANABARRO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0271",
+  "nome": "CRVA PORTAO",
+  "municipio": "PORTAO",
+  "rcpn": "Serviço Registral de Portão (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0272",
+  "nome": "POSTO AVANCADO ESTRELA",
+  "municipio": "ESTRELA",
+  "rcpn": "Serviço Notarial e Registral de Estrela (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0273",
+  "nome": "CRVA SELBACH",
+  "municipio": "SELBACH",
+  "rcpn": "Serviço Notarial e Registral de SELBACH (TP, RCPN, RCPJ, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0275",
+  "nome": "CRVA SEGREDO",
+  "municipio": "SEGREDO",
+  "rcpn": "Serviço Notarial e Registral de SEGREDO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0276",
+  "nome": "CRVA CRISTAL",
+  "municipio": "CRISTAL",
+  "rcpn": "Serviço Notarial e Registral de CRISTAL (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": 0.035,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0281",
+  "nome": "CRVA PAROBE",
+  "municipio": "PAROBE",
+  "rcpn": "Serviço Notarial e Registral de PAROBÉ (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0285",
+  "nome": "CRVA GUARANI DAS MISSOES",
+  "municipio": "GUARANI DAS MISSOES",
+  "rcpn": "Serviço Notarial e Registral de Guarani das Missões (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0288",
+  "nome": "CRVA ROCA SALES",
+  "municipio": "ROCA SALES",
+  "rcpn": "Serviço Registral de ROCA SALES (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0289",
+  "nome": "CRVA TAVARES",
+  "municipio": "TAVARES",
+  "rcpn": "Serviço Notarial e Registral de TAVARES (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0292",
+  "nome": "CRVA SAO FRANCISCO DE PAULA",
+  "municipio": "SAO FRANCISCO DE PAULA",
+  "rcpn": "Serviço Registral de São Francisco de Paula (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0293",
+  "nome": "CRVA SAO GABRIEL",
+  "municipio": "SAO GABRIEL",
+  "rcpn": "Serviço Registral de São Gabriel (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0294",
+  "nome": "CRVA SAO FRANCISCO DE ASSIS",
+  "municipio": "SAO FRANCISCO DE ASSIS",
+  "rcpn": "Serviço Notarial e Registral de São Francisco de Assis (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0295",
+  "nome": "CRVA SANTA BARBARA DO SUL",
+  "municipio": "SANTA BARBARA DO SUL",
+  "rcpn": "Serviço Registral de Santa Bárbara do Sul (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0297",
+  "nome": "CRVA DE AMARAL FERRADOR",
+  "municipio": "AMARAL FERRADOR",
+  "rcpn": "Serviço Not. e Registral de Amaral Ferrador (TN, TP, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0298",
+  "nome": "CRVA BOTUCARAI",
+  "municipio": "CANDELARIA",
+  "rcpn": "Serviço Notarial e Registral de Candelária (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0300",
+  "nome": "CRVA ARATIBA",
+  "municipio": "ARATIBA",
+  "rcpn": "Serviço Notarial e Registral de ARATIBA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0301",
+  "nome": "CRVA CACAPAVA",
+  "municipio": "CACAPAVA DO SUL",
+  "rcpn": "Serviço Notarial e Registral de caçapava do Sul (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.035,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0304",
+  "nome": "CRVA ITACURUBI",
+  "municipio": "ITACURUBI",
+  "rcpn": "Serviço Notarial e Registral de ITACURUBI (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0305",
+  "nome": "CRVA SOBRADINHO",
+  "municipio": "SOBRADINHO",
+  "rcpn": "Serviço Registral de Sobradinho (RCPN, RI)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0307",
+  "nome": "CRVA BOCA DO MONTE SANTA MARIA",
+  "municipio": "SANTA MARIA",
+  "rcpn": "Serviço Notarial e Registral de BOCA DO MONTE (TN, RCPN)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0308",
+  "nome": "CRVA TRIUNFO",
+  "municipio": "TRIUNFO",
+  "rcpn": "Serviço Notarial e Registral de COSTA DA CADEIA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0309",
+  "nome": "POSTO AVANCADO CRUZEIRO DO SUL",
+  "municipio": "CRUZEIRO DO SUL",
+  "rcpn": "Serviço Registral de CRUZEIRO DO SUL (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0310",
+  "nome": "POSTO AVANCADO GETULIO VARGAS",
+  "municipio": "GETULIO VARGAS",
+  "rcpn": "Serviço Registral de Getúlio Vargas (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0312",
+  "nome": "POSTO AVANCADO SANTIAGO",
+  "municipio": "SANTIAGO",
+  "rcpn": "Serviço Registral de Santiago (RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0313",
+  "nome": "POSTO AVANCADO TRIUNFO",
+  "municipio": "TRIUNFO",
+  "rcpn": "Serviço Notarial e Registral de Triunfo (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0317",
+  "nome": "POSTO AVANCADO DE SEBERI",
+  "municipio": "SEBERI",
+  "rcpn": "Serviço Registral de Seberi (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0318",
+  "nome": "CRVA PALMITINHO",
+  "municipio": "PALMITINHO",
+  "rcpn": "Serviço Notarial e Registral de PALMITINHO (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0320",
+  "nome": "POSTO AVANCADO CORONEL BICACO",
+  "municipio": "CORONEL BICACO",
+  "rcpn": "Serviço Notarial e Registral de Coronel Bicaco (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0323",
+  "nome": "CRVA JABOTICABA",
+  "municipio": "JABOTICABA",
+  "rcpn": "Serviço Notarial e Registral de JABOTICABA (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": 0.02,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0324",
+  "nome": "CRVA BUTIA",
+  "municipio": "BUTIA",
+  "rcpn": "Serviço Registral de Butiá (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0325",
+  "nome": "POSTO AVANCADO GUAPORE",
+  "municipio": "GUAPORE",
+  "rcpn": "Serviço Notarial e Registral de Guaporé (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0327",
+  "nome": "POSTO AVANCADO CARLOS BARBOSA",
+  "municipio": "CARLOS BARBOSA",
+  "rcpn": "Serviço Notarial e Registral de Carlos Barbosa (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0330",
+  "nome": "CRVA VENANCIO AIRES",
+  "municipio": "VENANCIO AIRES",
+  "rcpn": "Serviço Notarial e Registral de VILA DEODORO (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0332",
+  "nome": "POSTO AVANCADO DE CAMAQUA",
+  "municipio": "CAMAQUA",
+  "rcpn": "Serviço Notarial e Registral de Camaquã (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0333",
+  "nome": "POSTO AVANCADO SAO BORJA",
+  "municipio": "SAO BORJA",
+  "rcpn": "Serviço Notarial e Registral de São Borja (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0334",
+  "nome": "CRVA SANTO ANTONIO DAS MISSOES",
+  "municipio": "SANTO ANTONIO DAS MISSOES",
+  "rcpn": "Serviço Registral de Santo Antônio das Missões (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0335",
+  "nome": "CRVA SAO VALENTIM",
+  "municipio": "SAO VALENTIM",
+  "rcpn": "Serviço Registral de São Valentim (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0336",
+  "nome": "CRVA DE ENCRUZILHADA DO SUL",
+  "municipio": "ENCRUZILHADA DO SUL",
+  "rcpn": "Serviço Registral de Encruzilhada do Sul (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0337",
+  "nome": "CRVA BAGE",
+  "municipio": "BAGE",
+  "rcpn": "Serviço Registral de Bagé (RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0338",
+  "nome": "CRVA TENENTE PORTELA",
+  "municipio": "TENENTE PORTELA",
+  "rcpn": "Serviço Notarial e Registral de Tenente Portela (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0339",
+  "nome": "CRVA SAO JERONIMO",
+  "municipio": "SAO JERONIMO",
+  "rcpn": "Serviço Registral de São Jerônimo (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0340",
+  "nome": "CRVA NOVA HARTZ",
+  "municipio": "NOVA HARTZ",
+  "rcpn": "Serviço Registral de NOVA HARTZ (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0342",
+  "nome": "CRVA SAO JOSE DO OURO",
+  "municipio": "SAO JOSE DO OURO",
+  "rcpn": "Serviço Notarial e Registral de São José do Ouro (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0343",
+  "nome": "CRVA JARI",
+  "municipio": "JARI",
+  "rcpn": "Serviço Notarial e Registral de JARI (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0344",
+  "nome": "CRVA ALEGRETE",
+  "municipio": "ALEGRETE",
+  "rcpn": "Serviço Notarial e Registral de Alegrete (TP, RCPJ, RCPN, RTD)",
+  "aliquota": 0.03,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0345",
+  "nome": "CRVA CATUIPE",
+  "municipio": "CATUIPE",
+  "rcpn": "Serviço Notarial e Registral de Catuípe (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0346",
+  "nome": "CRVA PANTANO GRANDE",
+  "municipio": "PANTANO GRANDE",
+  "rcpn": "Serviço Notarial e Registral de PANTANO GRANDE (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0347",
+  "nome": "CRVA AUGUSTO PESTANA",
+  "municipio": "AUGUSTO PESTANA",
+  "rcpn": "Serviço Notarial e Registral de Augusto Pestana (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0348",
+  "nome": "CRVA TERRA DE AREIA",
+  "municipio": "TERRA DE AREIA",
+  "rcpn": "Serviço Notarial e Registral de TERRA DE AREIA (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0350",
+  "nome": "CRVA IJUÍ",
+  "municipio": "IJUI",
+  "rcpn": "Serviço Registral de Ijuí (RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0352",
+  "nome": "POSTO AVANCADO SALTO DO JACUI",
+  "municipio": "SALTO DO JACUI",
+  "rcpn": "Serviço Registral de Salto do Jacuí (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0353",
+  "nome": "CRVA DE VIAMÃO - ÁGUAS CLARAS",
+  "municipio": "VIAMAO",
+  "rcpn": "Serviço Notarial e Registral de ÁGUAS CLARAS (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0354",
+  "nome": "PAV DE BARRA DO RIBEIRO",
+  "municipio": "BARRA DO RIBEIRO",
+  "rcpn": "Serviço Registral de Barra do Ribeiro (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0355",
+  "nome": "POSTO AVANÇADO PARAI",
+  "municipio": "PARAI",
+  "rcpn": "Serviço Notarial e Registral de PARAÍ (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0356",
+  "nome": "CRVA ALVORADA",
+  "municipio": "ALVORADA",
+  "rcpn": "Serviço Notarial e Registral de Alvorada (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0357",
+  "nome": "CRVA DA QUINTA - RIO GRANDE",
+  "municipio": "RIO GRANDE",
+  "rcpn": "Serviço Notarial e Registral de QUINTA (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0358",
+  "nome": "CRVA CIDREIRA",
+  "municipio": "CIDREIRA",
+  "rcpn": "Serviço Notarial e Registral de CIDREIRA (RCPN, RCPJ, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0359",
+  "nome": "POSTO AVANCADO ZONA NORTE",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral de Porto Alegre (RCPN) - 6ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0360",
+  "nome": "CRVA Erval Grande",
+  "municipio": "ERVAL GRANDE",
+  "rcpn": "Serviço Notarial e Registral de ERVAL GRANDE (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0361",
+  "nome": "CRVA MIRAGUAI",
+  "municipio": "MIRAGUAI",
+  "rcpn": "Serviço Registral de MIRAGUAÍ (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0362",
+  "nome": "CRVA BARROS CASSAL",
+  "municipio": "BARROS CASSAL",
+  "rcpn": "Serviço Notarial e Registral de BARROS CASSAL (TP, RCPN, RCPJ, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0363",
+  "nome": "POSTO AVANÇADO DE CANDIOTA",
+  "municipio": "CANDIOTA",
+  "rcpn": "Serviço Notarial e Registral de CANDIOTA (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0364",
+  "nome": "POSTO AVANÇADO DE TUPANCIRETA",
+  "municipio": "TUPANCIRETA",
+  "rcpn": "Serviço Notarial e Registral de Tupanciretã (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0365",
+  "nome": "PAV DE FREDERICO WESTPHALEN",
+  "municipio": "FREDERICO WESTPHALEN",
+  "rcpn": "Serviço Notarial e Registral de Frederico Westphalen (TN, RCPN)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0367",
+  "nome": "POSTO AVANÇADO TUPARENDI",
+  "municipio": "TUPARENDI",
+  "rcpn": "Serviço Registral de TUPARENDI (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0368",
+  "nome": "CRVA NOVA PALMA",
+  "municipio": "NOVA PALMA",
+  "rcpn": "Serviço Notarial e Registral de NOVA PALMA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0369",
+  "nome": "CRVA CAPÃO DO LEÃO",
+  "municipio": "CAPAO DO LEAO",
+  "rcpn": "Serviço Notarial e Registral de CAPÃO DO LEÃO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0370",
+  "nome": "CRVA MORUNGAVA",
+  "municipio": "GRAVATAI",
+  "rcpn": "Serviço Notarial e Registral de MORUNGAVA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0371",
+  "nome": "CRVA TRAMANDAÍ",
+  "municipio": "TRAMANDAI",
+  "rcpn": "Serviço Notarial e Registral de Tramandaí (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0372",
+  "nome": "CRVA TAPERA",
+  "municipio": "TAPERA",
+  "rcpn": "Serviço Notarial e Registral de Tapera (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0373",
+  "nome": "CRVA SANTO ANTONIO DA PATRULHA",
+  "municipio": "SANTO ANTONIO DA PATRULHA",
+  "rcpn": "Serviço Notarial e Registral de Santo Antônio da Patrulha (TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0374",
+  "nome": "CRVA DE CHAPADA",
+  "municipio": "CHAPADA",
+  "rcpn": "Serviço Registral de CHAPADA (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0375",
+  "nome": "POSTO AVANÇADO DE SANTO AUGUST",
+  "municipio": "SANTO AUGUSTO",
+  "rcpn": "Serviço Notarial e Registral de Santo Augusto (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0376",
+  "nome": "CRVA MANICA",
+  "municipio": "VIAMAO",
+  "rcpn": "Serviço Notarial e Registral de ITAPUÃ E PASSO DA AREIA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0377",
+  "nome": "CRVA CAMPO NOVO",
+  "municipio": "CAMPO NOVO",
+  "rcpn": "Serviço Notarial e Registral de Campo Novo (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0379",
+  "nome": "CRVA CAXIAS DO SUL 2",
+  "municipio": "CAXIAS DO SUL",
+  "rcpn": "Serviço Registral de Caxias do Sul (RCPN) - 2ª Zona",
+  "aliquota": 0.04,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0380",
+  "nome": "CRVA CASSINO",
+  "municipio": "RIO GRANDE",
+  "rcpn": "Serviço Notarial e Registral de CASSINO (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0381",
+  "nome": "CRVA NONOAI",
+  "municipio": "NONOAI",
+  "rcpn": "Serviço Notarial e Registral de Nonoai (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0382",
+  "nome": "POSTO AVANCADO TRES CACHOEIRAS",
+  "municipio": "TRES CACHOEIRAS",
+  "rcpn": "Serviço Notarial e Registral de TRÊS CACHOEIRAS (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0383",
+  "nome": "POSTO AVANCADO ARROIO DO SAL",
+  "municipio": "ARROIO DO SAL",
+  "rcpn": "Serviço Notarial e Registral de ARROIO DO SAL (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0384",
+  "nome": "CRVA SAO MARTINHO",
+  "municipio": "SAO MARTINHO",
+  "rcpn": "Serviço Notarial e Registral de SÃO MARTINHO (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0385",
+  "nome": "PAV RODEIO BONITO",
+  "municipio": "RODEIO BONITO",
+  "rcpn": "Serviço Notarial e Registral (TP, RI, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0386",
+  "nome": "CRVA CANGUÇU VILA POSTO BRANCO",
+  "municipio": "CANGUCU",
+  "rcpn": "Serviço Notarial e de Registro de Iguatemi (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0387",
+  "nome": "CRVA PASSO DO SOBRADO",
+  "municipio": "PASSO DO SOBRADO",
+  "rcpn": "Serviço Notarial e Registral de PASSO DO SOBRADO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0388",
+  "nome": "CRVA ERNESTINA",
+  "municipio": "ERNESTINA",
+  "rcpn": "Serviço Notarial e Registral de ERNESTINA (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0389",
+  "nome": "CRVA PARAISO DO SUL",
+  "municipio": "PARAISO DO SUL",
+  "rcpn": "Serviço Notarial e Registral de PARAÍSO DO SUL (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0390",
+  "nome": "CRVA CONDOR",
+  "municipio": "CONDOR",
+  "rcpn": "Serviço Registral de CONDOR (RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0391",
+  "nome": "CRVA ESTACAO",
+  "municipio": "ESTACAO",
+  "rcpn": "Serviço Notarial e Registral de ESTAÇÃO (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0392",
+  "nome": "CRVA VIAMAO",
+  "municipio": "VIAMAO",
+  "rcpn": "Serviço Registral (RCPN - Calcadao Tapir Rocha)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0393",
+  "nome": "CRVA LAGOÃO",
+  "municipio": "LAGOAO",
+  "rcpn": "Serviço Notarial e Registral de Lagoão",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0394",
+  "nome": "CRVA DOUTOR MAURICIO CARDOSO",
+  "municipio": "DOUTOR MAURICIO CARDOSO",
+  "rcpn": "Serviço Notarial e Registral de DOUTOR MAURÍCIO CARDOSO (TN, TP, RCPJ, RCPN, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0395",
+  "nome": "CRVA MAXIMILIANO DE ALMEIDA",
+  "municipio": "MAXIMILIANO DE ALMEIDA",
+  "rcpn": "Serviço Notarial e Registral de MAXIMILIANO DE ALMEIDA (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0397",
+  "nome": "CRVA SAO VICENTE DO SUL",
+  "municipio": "SAO VICENTE DO SUL",
+  "rcpn": "Serviço Notarial e Registral (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0398",
+  "nome": "CRVA NÃO-ME-TOQUE",
+  "municipio": "NAO-ME-TOQUE",
+  "rcpn": "Serviço Notarial e Registral (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0399",
+  "nome": "CRVA BARAO",
+  "municipio": "BARAO",
+  "rcpn": "Serviço Notarial e Registral de BARÃO (TN, RCPN)",
+  "aliquota": 0.05,
+  "confiancaAliquota": "baixa"
+ },
+ {
+  "codigo": "CRVA0400",
+  "nome": "CRVA BROCHIER",
+  "municipio": "BROCHIER",
+  "rcpn": "Serviço Notarial e Registral de Brochier (TN, TP, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0401",
+  "nome": "CRVA TRES PALMEIRAS",
+  "municipio": "TRES PALMEIRAS",
+  "rcpn": "Registro Civil de Pessoas Naturais de Tres Palmeiras",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0402",
+  "nome": "CRVA XANGRI-LA",
+  "municipio": "XANGRI-LA",
+  "rcpn": "Serviço Registral de Xangri-lá (RI, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0403",
+  "nome": "CRVA SÃO JOÃO DA URTIGA",
+  "municipio": "SAO JOAO DA URTIGA",
+  "rcpn": "Serviço Not.e Registral de São João da Urtiga (TN,TP,RCPN,RCPJ,RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0404",
+  "nome": "CRVA CAMPINA DAS MISSOES",
+  "municipio": "CAMPINA DAS MISSOES",
+  "rcpn": "Serviço Not. e Reg. de Campina das Missões (TP, RI, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0405",
+  "nome": "CRVA TRINDADE DO SUL",
+  "municipio": "TRINDADE DO SUL",
+  "rcpn": "Serviço Not.e Registral de Trindade do Sul (TN, TP, RCPN, RCPJ, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0406",
+  "nome": "",
+  "municipio": "PELOTAS",
+  "rcpn": "Serviço Notarial e Registral do BAIRRO FRAGATA (TN, RCPN)",
+  "aliquota": 0.04,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0407",
+  "nome": "CRVA EXTREMO SUL",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral (RCPN) - 7ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ },
+ {
+  "codigo": "CRVA0408",
+  "nome": "CRVA VENANCIO AIRES",
+  "municipio": "VENANCIO AIRES",
+  "rcpn": "Registro Civil de Pessoas Naturais de Venâncio Aires",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0409",
+  "nome": "CRVA PARECI NOVO",
+  "municipio": "PARECI NOVO",
+  "rcpn": "Serviço Notarial e Registral de Pareci Novo (TN, RCPN)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0410",
+  "nome": "CRVA CAPELA DE SANTANA",
+  "municipio": "CAPELA DE SANTANA",
+  "rcpn": "Serviço Not.e Registral de Capela de Santana (TN,TP,RCPN,RCPJ,RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0411",
+  "nome": "CRVA CACHOEIRINHA",
+  "municipio": "CACHOEIRINHA",
+  "rcpn": "Serviço Registral de Cachoeirinha (RCPJ, RTD, RCPN-2ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "media"
+ },
+ {
+  "codigo": "CRVA0412",
+  "nome": "CRVA CAMPINAS DO SUL",
+  "municipio": "CAMPINAS DO SUL",
+  "rcpn": "Serviço Notarial e Registral de CAMPINAS DO SUL (TP, RCPJ, RCPN, RI, RTD)",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0413",
+  "nome": "CRVA ERECHIM II",
+  "municipio": "ERECHIM",
+  "rcpn": "Serviço Registral (RCPN, RCPJ, RTD) - 2ª Zona",
+  "aliquota": null,
+  "confiancaAliquota": "nao_encontrado"
+ },
+ {
+  "codigo": "CRVA0414",
+  "nome": "CRVA HÍPICA",
+  "municipio": "PORTO ALEGRE",
+  "rcpn": "Serviço Registral (RCPN) - 8ª Zona",
+  "aliquota": 0.05,
+  "confiancaAliquota": "alta"
+ }
+]

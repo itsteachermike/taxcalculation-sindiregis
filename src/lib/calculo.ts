@@ -103,6 +103,18 @@ export function compararMeses(a: Mes, b: Mes): number {
   return x.ano * 12 + x.mes - (y.ano * 12 + y.mes);
 }
 
+/** Mês atual em Brasília, no formato "AAAA-MM". */
+export function mesAtual(agora: Date = new Date()): Mes {
+  const partes = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Sao_Paulo",
+    year: "numeric",
+    month: "2-digit",
+  }).formatToParts(agora);
+  const ano = partes.find((p) => p.type === "year")!.value;
+  const mes = partes.find((p) => p.type === "month")!.value;
+  return `${ano}-${mes}`;
+}
+
 export function arred(v: number): number {
   return Math.round((v + Number.EPSILON) * 100) / 100;
 }
