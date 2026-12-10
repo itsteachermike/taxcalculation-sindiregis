@@ -1,0 +1,238 @@
+municipio,aliquota_percentual,tipo,lei_fonte,url_fonte,confianca,observacao
+AGUDO,,desconhecido,"Lei 1.014/1995 (CTM Agudo), alterada pela Lei 2.068/2017 - alíquotas em anexo",https://sapl.agudo.rs.leg.br/ta/39/text,nao_encontrado,lei prevê ISS de cartórios sobre emolumentos; anexo de alíquotas não localizado
+AJURICABA,5,percentual,Cadastro municipal Sistema Nacional NFS-e/Siconfi (via agregador NCM Buscador); lei municipal não identificada,https://buscadorncm.com.br/iss/rs/ajuricaba,baixa,trecho de agregador mostra 21.01 a 5% (68% das cidades cobram menos) - ambíguo; alíquota mais comum do município 3%
+ALECRIM,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+ALEGRETE,3,percentual,"LC 44/2011 (CTM Alegrete), Anexo I - nota: serviços não especificados 3%",https://leismunicipais.com.br/a2/rs/a2/alegrete/lei-complementar/2011/4/44/lei-complementar-n-44-2011-reformula-o-codigo-tributario-do-municipio-consolida-a-legislacao-tributaria-revoga-a-lei-complementar-n-342010-e-da-outras-providencias,baixa,só achei alíquota residual/geral 3% do Anexo I; linha 21.01 não vista
+ALVORADA,,desconhecido,Lei 2.586/2012 (CTM) e Lei 3.042 (alíquotas ISS),https://www.alvorada.rs.gov.br/fazenda/,nao_encontrado,tabela da Lei 3.042 não acessível; agregador: alíquota mais comum 2%
+AMARAL FERRADOR,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+ANTONIO PRADO,,desconhecido,Lei municipal na Câmara de Antônio Prado (lista com item 21/21.01),https://www.camaraantonioprado.rs.gov.br/proposicoes/Leis-ordinarias/0/1/0/2341,nao_encontrado,"lei lista item 21.01 e base = emolumentos, mas alíquota não visível no trecho"
+ARATIBA,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+ARROIO DO MEIO,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+ARROIO DO SAL,,desconhecido,"Código Tributário de Arroio do Sal, art. 61/61-A e Anexo I (lista inclui 21.01)",https://leismunicipais.com.br/codigo-tributario-arroio-do-sal-rs,nao_encontrado,faixa 2% a 5%; Anexo I com a alíquota do 21.01 não visível
+ARROIO DO TIGRE,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+ARROIO GRANDE,,desconhecido,"Código Tributário de Arroio Grande (1998), alterado por Lei 3.497/2025",https://leismunicipais.com.br/a1/codigo-tributario-arroio-grande-rs-1998-12-30-versao-original,nao_encontrado,lista inclui 21.01; só vi alíquota mínima geral 2% (Lei 3.497/2025)
+ARVOREZINHA,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+AUGUSTO PESTANA,,desconhecido,,,nao_encontrado,"agregador: alíquota mais comum 2,5%; 21.01 não visto"
+BAGE,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 5%; 21.01 não visto
+BARAO,5,percentual,Cadastro municipal Sistema Nacional NFS-e (via agregador NCM Buscador); lei municipal não identificada,https://buscadorncm.com.br/iss/rs/barao,baixa,"só agregador privado (host bloqueado), trecho 21.01 a 5% ambíguo; lei não confirmada"
+BARRA DO RIBEIRO,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 5%; 21.01 não visto
+BARROS CASSAL,,desconhecido,CTM Barros Cassal redação LC 336/2003 (declarada inconstitucional pelo TJRS quanto a ISS de cartórios),https://arpensp.org.br/noticia/4098,nao_encontrado,TJRS julgou inconstitucional a tributação de cartórios pela lei de 2003; lei atual não localizada
+BENTO GONCALVES,5,percentual,"LC 183/2013 (CTM Bento Gonçalves), dispositivo de alíquotas: subitens 12.09; 12.10; 15.01-15.18; 21.01; 22.01; 31.01 = 5%",http://sapl.camarabento.rs.gov.br/ta/62/text,media,trecho literal da LC 183/2013 no SAPL (versão consolidada 2015-2016); alíquota geral 3%; base = emolumentos excl. selo digital; conferir alterações posteriores
+BOA VISTA DO BURICA,,desconhecido,,http://sid.pge.rs.gov.br/pareceres/pa18039.pdf,nao_encontrado,Parecer PGE-RS 18.039/20 trata do município mas alíquota não vista; agregador: alíquota mais comum 2%
+BOM JESUS,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+BOM PRINCIPIO,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+BOM RETIRO DO SUL,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 5% (desde 19/03/2026); 21.01 não visto
+BOQUEIRAO DO LEAO,,desconhecido,,,nao_encontrado,"agregador: alíquota mais comum 2,5%; 21.01 não visto"
+BROCHIER,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+BUTIA,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 2%; 21.01 não visto
+CACAPAVA DO SUL,3.5,percentual,"Lei Municipal 1.600/2003, art. 7º, A, V",http://www.colegionotarialrs.org.br/Noticias/VisualizarNoticia/701,baixa,"sentença antiga (Colégio Notarial RS) aplicou 3,5% s/ receita bruta; vigência atual não confirmada"
+CACHOEIRA DO SUL,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+CACHOEIRINHA,5,percentual,"Código Tributário Municipal de Cachoeirinha (consolidação leismunicipais), item 21; Lei 2.233/2003 previa 2,5%",https://leismunicipais.com.br/codigo-tributario-cachoeirinha-rs,media,"consolidação indica 5% sobre emolumentos; Lei 2.233/2003 fixava 2,5% s/ receita bruta - conferir vigência"
+CAIBATE,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+CAMAQUA,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+CAMPINA DAS MISSOES,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+CAMPINAS DO SUL,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+CAMPO BOM,,desconhecido,"Lei do ISSQN de Campo Bom (compilação 2015-12-15), lista com item 21",https://leggicomunali.it/issqn-iss-campo-bom-rs-2015-12-15-versao-compilada,nao_encontrado,lista inclui item 21; alíquota não visível no trecho
+CAMPO NOVO,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+CANDELARIA,,desconhecido,Código Tributário de Candelária (leismunicipais) - tabela 'Cartório de Registros Públicos',https://leismunicipais.com.br/codigo-tributario-candelaria-rs,nao_encontrado,trecho mostra valor ambíguo '300%' em tabela (possível ISS fixo/UFM); não interpretável
+CANDIOTA,,desconhecido,,,nao_encontrado,"agregador: alíquota mais comum 3,5%; 21.01 não visto"
+CANELA,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+CANGUCU,,desconhecido,,https://leismunicipais.com.br/codigo-tributario-cangucu-rs,nao_encontrado,código consultado só mostra alíquotas de outros tributos
+CANOAS,5,percentual,Lei 4.818/2003 alterada por Lei 6.824/2025 (PL 19/2025); Lista de serviços/CNAE 2026 subitem 2101,https://www.canoas.rs.gov.br/wp-content/uploads/2026/01/Lista-de-servicoCNAE-aliquotas-incidencia-e-retencao-2026.pdf,media,elevada de 3% para 5% a partir de 12/01/2026; tabela oficial 2026 (via trecho de busca)
+CAPAO DA CANOA,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+CAPAO DO LEAO,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 4%; 21.01 não visto
+CAPELA DE SANTANA,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 3%; 21.01 não visto
+CARAZINHO,,fixo,CTM Carazinho - ISS de notários/registradores (subitem 21.01); liminar com base no art. 9º §1º DL 406/68,https://www.colnotrs.org.br/Noticias/VisualizarNoticia/747,baixa,notícia COLNOT-RS: liminar determinou ISS fixo p/ cartórios; situação atual e alíquota legal não confirmadas (STJ afasta ISS fixo p/ cartórios)
+CARLOS BARBOSA,,desconhecido,,,nao_encontrado,nenhuma fonte municipal localizada
+CASCA,,desconhecido,,,nao_encontrado,agregador: alíquota mais comum 2%; 21.01 não visto
+CATUIPE,5,percentual,Dados Siconfi/DCA ou cadastro NFS-e (via agregador NCM Buscador); lei municipal não identificada,https://buscadorncm.com.br/iss/rs/catuipe,baixa,só agregador privado (host bloqueado); alíquota mais comum do município 3%
+CAXIAS DO SUL,4,percentual,LC 12/1994 (CTM) - tabela subitem 2101; agregador cita LC 217/2003,https://contabilidade.com/tabela-codigos-iss-aliquota-caxias-do-sul-rs/,baixa,apenas tabela de terceiro (contabilidade.com); não confirmado em fonte oficial
+CERRO GRANDE DO SUL,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 4% (agregador)
+CERRO LARGO,,desconhecido,,,nao_encontrado,nenhuma aliquota encontrada
+CHAPADA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+CHARQUEADAS,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 4%, faixa 4-5% (agregador)"
+CHIAPETTA,5,percentual,Cadastro municipal no Sistema Nacional NFS-e (item 21.01) via agregador,https://buscadorncm.com.br/iss/rs/chiapetta,baixa,Trecho de busca do NCM Buscador cita 21.01=5% (pagina nao acessivel; host bloqueado); lei municipal nao lida
+CIDREIRA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+CIRIACO,5,percentual,Cadastro municipal no Sistema Nacional NFS-e (item 21.01) via agregador,https://buscadorncm.com.br/iss/rs/ciriaco,baixa,Trecho de busca do NCM Buscador cita 21.01=5% vigente desde 01/04/2026; lei municipal nao lida
+CONDOR,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 3%, faixa 3-5% (agregador)"
+CONSTANTINA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+CORONEL BICACO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+CRISSIUMAL,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 3%, faixa 2,5-5% (agregador)"
+CRISTAL,3.5,percentual,Siconfi/DCA e NFS-e (item 21.01) via agregador,https://buscadorncm.com.br/iss/rs/cristal,baixa,"Trecho de busca do NCM Buscador cita 21.01=3,5%; aliquota mais comum da cidade 2,5%; lei municipal nao lida"
+CRUZ ALTA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+CRUZEIRO DO SUL,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 2,5%, faixa 2,5-5% (agregador)"
+DAVID CANABARRO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+DOIS IRMAOS,5,percentual,Cadastro municipal no Sistema Nacional NFS-e (item 21.01) via agregador,https://buscadorncm.com.br/iss/rs/dois-irmaos,baixa,Trecho de busca do NCM Buscador cita 21.01=5%; lei municipal nao lida
+DOIS LAJEADOS,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+DOM FELICIANO,,desconhecido,,,nao_encontrado,"21.01 nao localizado; 330 de 334 codigos a 5% no cadastro NFS-e (agregador) - provavel 5%, nao confirmado"
+DOM PEDRITO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 5% (agregador)
+DOUTOR MAURICIO CARDOSO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+ELDORADO DO SUL,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 4% (agregador)
+ENCANTADO,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 2,5% (agregador)"
+ENCRUZILHADA DO SUL,,desconhecido,,,nao_encontrado,nao encontrado
+ENTRE-IJUIS,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+ERECHIM,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 3% (agregador); lei geral ISS possivelmente Lei 4.856/2010, nao lida"
+ERNESTINA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+ERVAL GRANDE,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 2,5% (agregador)"
+ESPUMOSO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+ESTACAO,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 3,5% (agregador)"
+ESTANCIA VELHA,,desconhecido,,,nao_encontrado,tabela oficial Lei 768/2002 (exercicio 2025) existe em estanciavelha.rs.gov.br mas host bloqueado; mais comum 3% (agregador)
+ESTEIO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+ESTRELA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+FAGUNDES VARELA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+FARROUPILHA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+FAXINAL DO SOTURNO,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+FELIZ,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+FLORES DA CUNHA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+FONTOURA XAVIER,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+FREDERICO WESTPHALEN,5,percentual,Cadastro municipal no Sistema Nacional NFS-e (item 21.01) via agregador,https://buscadorncm.com.br/iss/rs/frederico-westphalen,baixa,Trecho de busca do NCM Buscador cita 21.01=5%; lei municipal nao lida
+GARIBALDI,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+GAURAMA,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 3,5% (agregador)"
+GETULIO VARGAS,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+GIRUA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+GRAMADO,,desconhecido,,,nao_encontrado,lei municipal com Anexo II de aliquotas (gramado.rs.leg.br) nao lida
+GRAVATAI,,desconhecido,,,nao_encontrado,"so achei aliquota mais comum 3,5% (agregador)"
+GUAIBA,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 2% (agregador)
+GUAPORE,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+GUARANI DAS MISSOES,,desconhecido,,,nao_encontrado,so achei aliquota mais comum 3% (agregador)
+HARMONIA,,desconhecido,,https://buscadorncm.com.br/iss/rs/harmonia,nao_encontrado,"21.01 nao localizado; so achei aliquota mais comum 3% (314/333 codigos, faixa 3-5%) (agregador)"
+HORIZONTINA,,desconhecido,,https://buscadorncm.com.br/iss/rs/horizontina,nao_encontrado,"21.01 nao localizado; mais comum 3% (139), 2% (123), 5% (72); 17 codigos 3->2% em 26/02/2026 (agregador)"
+HUMAITA,,desconhecido,,https://buscadorncm.com.br/iss/rs/humaita,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (199/333) (agregador)
+IBIRAIARAS,,desconhecido,,https://buscadorncm.com.br/iss/rs/ibiraiaras,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 4% (agregador)
+IBIRUBA,,desconhecido,,https://buscadorncm.com.br/iss/rs/ibiruba,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+IGREJINHA,,desconhecido,,https://buscadorncm.com.br/iss/rs/igrejinha,nao_encontrado,"21.01 nao localizado; mais comum 2% (219/334), faixa 2-5% (agregador)"
+IJUI,,desconhecido,,https://buscadorncm.com.br/iss/rs/ijui,nao_encontrado,"21.01 nao localizado; 2% em 242, 5% em 72, 3% em 19 codigos (agregador)"
+IMBE,,desconhecido,,https://buscadorncm.com.br/iss/rs/imbe,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+INDEPENDENCIA,,desconhecido,,,nao_encontrado,nenhuma aliquota encontrada
+ITACURUBI,,desconhecido,,https://buscadorncm.com.br/iss/rs/itacurubi,nao_encontrado,"21.01 nao localizado; mais comum 4% (322/333), faixa 2-4% (agregador)"
+ITAQUI,4,percentual,"Cadastro municipal no Sistema Nacional NFS-e, codigo 21.01.01.000 (via agregador)",https://buscadorncm.com.br/iss/rs/itaqui,baixa,Trecho de busca do NCM Buscador: 21.01.01.000 alterado de 3% para 4% em 10/04/2026; lei municipal nao lida
+IVOTI,,desconhecido,,https://buscadorncm.com.br/iss/rs/ivoti,nao_encontrado,"21.01 nao localizado; 2% em 262/334, 5% em 72 codigos (agregador)"
+JABOTICABA,2,percentual,"Cadastro municipal no Sistema Nacional NFS-e (extrato 03/09/2026, via agregador)",https://buscadorncm.com.br/iss/rs/jaboticaba,baixa,inferencia: agregador indica 2% em 333 de 333 codigos (logo inclui 21.01); lei municipal nao lida
+JAGUARAO,,desconhecido,,https://buscadorncm.com.br/iss/rs/jaguarao,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+JAGUARI,,desconhecido,,https://buscadorncm.com.br/iss/rs/jaguari,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 5% (agregador)
+JAQUIRANA,,desconhecido,,https://buscadorncm.com.br/iss/rs/jaquirana,nao_encontrado,"21.01 nao localizado; mais comum 3%, faixa 3-5% (agregador)"
+JARI,,desconhecido,,https://buscadorncm.com.br/iss/rs/jari,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+JULIO DE CASTILHOS,,desconhecido,,https://buscadorncm.com.br/iss/rs/julio-de-castilhos,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 4% (agregador)
+LAGOA VERMELHA,,desconhecido,,https://buscadorncm.com.br/iss/rs/lagoa-vermelha,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+LAGOAO,,desconhecido,,https://buscadorncm.com.br/iss/rs/lagoao,nao_encontrado,"21.01 nao localizado; mais comum 3%, vigente desde 26/12/2025 (agregador)"
+LAJEADO,,desconhecido,,https://buscadorncm.com.br/iss/rs/lajeado,nao_encontrado,"21.01 nao localizado; mais comum 2,5% (agregador); houve ADIN do PGJ no TJRS contra cobranca de ISS de cartorios no CTM de Lajeado - verificar"
+MANOEL VIANA,,desconhecido,,https://buscadorncm.com.br/iss/rs/manoel-viana,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+MARAU,,desconhecido,,https://buscadorncm.com.br/iss/rs/marau,nao_encontrado,21.01 nao localizado; mais comum 2% (agregador); historico de liminar contra lei municipal de ISS de cartorios (IRIB) - verificar
+MARIANA PIMENTEL,,desconhecido,,https://buscadorncm.com.br/iss/rs/mariana-pimentel,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 5% (agregador)
+MARQUES DE SOUZA,,desconhecido,,https://buscadorncm.com.br/iss/rs/marques-de-souza,nao_encontrado,"21.01 nao localizado; mais comum 3% (242/333), faixa 3-5% (agregador)"
+MAXIMILIANO DE ALMEIDA,,desconhecido,,https://buscadorncm.com.br/iss/rs/maximiliano-de-almeida,nao_encontrado,"21.01 nao localizado; 3% em 299, 2% em 34 codigos (agregador)"
+MIRAGUAI,,desconhecido,,https://buscadorncm.com.br/iss/rs/miraguai,nao_encontrado,"21.01 nao localizado; mais comum 3% (219/333), faixa 3-5% (agregador)"
+MONTENEGRO,,desconhecido,,https://buscadorncm.com.br/iss/rs/montenegro,nao_encontrado,"21.01 nao localizado; mais comum 3,5% (227/334), faixa 2-5% (agregador); CTM = LC 4.010/2003"
+MUCUM,,desconhecido,,https://buscadorncm.com.br/iss/rs/mucum,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 2% (agregador)
+NAO-ME-TOQUE,,desconhecido,,https://buscadorncm.com.br/iss/rs/nao-me-toque,nao_encontrado,"21.01 nao localizado; 3% em 198, 5% em 72, 2% em 64 codigos (agregador)"
+NONOAI,,desconhecido,,https://buscadorncm.com.br/iss/rs/nonoai,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+NOVA BASSANO,,desconhecido,,https://buscadorncm.com.br/iss/rs/nova-bassano,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 2% (agregador)
+NOVA HARTZ,,desconhecido,,https://buscadorncm.com.br/iss/rs/nova-hartz,nao_encontrado,21.01 nao localizado; mais comum 3% (agregador)
+NOVA PALMA,,desconhecido,,https://buscadorncm.com.br/iss/rs/nova-palma,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+NOVA PETROPOLIS,,desconhecido,,https://buscadorncm.com.br/iss/rs/nova-petropolis,nao_encontrado,21.01 nao localizado; mais comum 3% (414/635) (agregador)
+NOVA PRATA,,desconhecido,,https://buscadorncm.com.br/iss/rs/nova-prata,nao_encontrado,"21.01 nao localizado; mais comum 3%, faixa 3-5% (agregador)"
+NOVA SANTA RITA,,desconhecido,,https://buscadorncm.com.br/iss/rs/nova-santa-rita,nao_encontrado,21.01 nao localizado; mais comum 2% (agregador)
+NOVO HAMBURGO,,desconhecido,,https://buscadorncm.com.br/iss/rs/novo-hamburgo,nao_encontrado,21.01 nao localizado; CTM = Lei 1.031/2003; decreto de 2006 tem subsecao propria p/ cartorios (nao lido); mais comum 2% (agregador)
+OSORIO,,desconhecido,,https://buscadorncm.com.br/iss/rs/osorio,nao_encontrado,21.01 nao localizado; mais comum 2% (254/334) (agregador)
+PALMARES DO SUL,,desconhecido,,https://buscadorncm.com.br/iss/rs/palmares-do-sul,nao_encontrado,"21.01 nao localizado; 3% em 423, 5% em 111 codigos (agregador)"
+PALMEIRA DAS MISSOES,,desconhecido,,https://buscadorncm.com.br/iss/rs/palmeira-das-missoes,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 3% (agregador)
+PALMITINHO,,desconhecido,,https://buscadorncm.com.br/iss/rs/palmitinho,nao_encontrado,"21.01 nao localizado; 3% em 193, 5% em 110, 4% em 30 codigos (agregador)"
+PANAMBI,,desconhecido,,https://buscadorncm.com.br/iss/rs/panambi,nao_encontrado,21.01 nao localizado; so achei aliquota mais comum 2% (agregador)
+PANTANO GRANDE,,desconhecido,,,nao_encontrado,nao pesquisado: limite de buscas web esgotado
+PARAI,,desconhecido,,,nao_encontrado,nao pesquisado: limite de buscas web esgotado
+PARAISO DO SUL,,desconhecido,,,nao_encontrado,nao pesquisado: limite de buscas web esgotado
+PARECI NOVO,,desconhecido,,,nao_encontrado,nao pesquisado: limite de buscas web esgotado
+PAROBE,,desconhecido,,,nao_encontrado,nao pesquisado: limite de buscas web esgotado
+PASSO DO SOBRADO,,desconhecido,,https://buscadorncm.com.br/iss/rs/passo-do-sobrado,nao_encontrado,só achei alíquota mais comum 3% (agregador); 21.01 não visto
+PASSO FUNDO,,desconhecido,,https://buscadorncm.com.br/iss/rs/passo-fundo,nao_encontrado,só achei alíquota mais comum 2% (agregador); 21.01 não visto
+PAVERAMA,,desconhecido,,https://buscadorncm.com.br/iss/rs/paverama,nao_encontrado,só achei alíquota mais comum 3% (agregador); 21.01 não visto
+PEDRO OSORIO,,desconhecido,"Lei 1.741/1998 (CTM), capítulo ISS reescrito pela Lei 2.162/2004",https://www.pedroosorio.rs.gov.br/legislacao/download-lei/1790,nao_encontrado,texto não acessado; alíquota mais comum 3% (agregador)
+PELOTAS,4,percentual,"Extrato de alíquotas do Portal Nacional NFS-e, código 210101 (vigência 18/12/2025), via agregador binobo; CTM Lei 2.758/1982",https://www.binobo.com.br/tabelas/iss/rs/pelotas,media,dado parametrizado pelo município na NFS-e nacional; lei municipal específica não lida
+PICADA CAFE,,desconhecido,,https://buscadorncm.com.br/iss/rs/picada-cafe,nao_encontrado,só achei alíquota mais comum 2% (agregador); 21.01 não visto
+PINHEIRO MACHADO,,desconhecido,,https://buscadorncm.com.br/iss/rs/pinheiro-machado,nao_encontrado,só achei alíquota mais comum 3% (agregador); 21.01 não visto
+PIRATINI,5,percentual,Cadastro Sistema Nacional NFS-e (via agregador NCM Buscador); lei municipal não identificada,https://buscadorncm.com.br/iss/rs/piratini,baixa,"trecho do agregador mostra 21.01 a 5% (mediana RS 3%) - ambíguo, mesmo padrão visto em outros municípios; alíquota mais comum 4%"
+PLANALTO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+PORTAO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+PORTO ALEGRE,5,percentual,LC 7/1973 (Tabela XII) e Decreto 15.416/2006; tabela de terceiro cita LC 785/2015 para subitem 21.01,https://contabilidade.com/tabela-codigos-iss-aliquota-porto-alegre,alta,"Confirmado pela guia ISSQN-e Nov/2026 de CRVA de Porto Alegre: imposto R$ 23.165,51 / receita R$ 463.310,43 = 5,00%. tabela de terceiro mostra 21.01 a 5%; Coletânea ISS 2024 da SMF lista 21.01 com '5%' (trecho truncado); base inclui o próprio imposto (cálculo por dentro, decreto 2020)"
+PORTO LUCENA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+PORTO XAVIER,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+QUARAI,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+RELVADO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+RESTINGA SECA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+RIO GRANDE,4,percentual,"Lei 6.822/2009 (CTM Rio Grande), lista anexa item 21.01; cadastro SIGISS código 2101",https://riogrande.sigiss.com.br/riogrande/download/lei6822de2009.pdf,media,"SIGISS municipal e Lei 6.822/2009 indicam 4%; lei prevê também alíquota fixa (Anexo I, Tabela I) para trabalho pessoal; conferir alterações (ex.: Lei 7.965/2015)"
+RIO PARDO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+ROCA SALES,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+RODEIO BONITO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+ROLANTE,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+RONDA ALTA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+ROSARIO DO SUL,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SALTO DO JACUI,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANANDUVA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANT'ANA DO LIVRAMENTO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTA BARBARA DO SUL,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTA CRUZ DO SUL,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTA MARIA,5,percentual,"LC 2/2001 (CTM Santa Maria), lista anexa item 21.01 (redação LC 76/2009)",https://leismunicipais.com.br/codigo-tributario-santa-maria-rs,media,"trecho da consolidação mostra '21.01 ... 5,00%'; não confirmei alterações posteriores; LC 112/2017 fixou mínimo 2%"
+SANTA ROSA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTA VITORIA DO PALMAR,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTIAGO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTO ANGELO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTO ANTONIO DA PATRULHA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTO ANTONIO DAS MISSOES,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTO AUGUSTO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SANTO CRISTO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO BORJA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO FRANCISCO DE ASSIS,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO FRANCISCO DE PAULA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO GABRIEL,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO JERONIMO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO JOAO DA URTIGA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO JOSE DO NORTE,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO JOSE DO OURO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO LEOPOLDO,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO LOURENCO DO SUL,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO LUIZ GONZAGA,,desconhecido,,,nao_encontrado,não pesquisado: limite de buscas web esgotado
+SAO MARCOS,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO MARTINHO,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO MIGUEL DAS MISSOES,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO PEDRO DO SUL,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO SEBASTIAO DO CAI,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO SEPE,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO VALENTIM,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAO VICENTE DO SUL,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAPIRANGA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SAPUCAIA DO SUL,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SARANDI,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SEBERI,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SEGREDO,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SELBACH,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SERAFINA CORREA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SOBRADINHO,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+SOLEDADE,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TAPEJARA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TAPERA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TAQUARA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TAQUARI,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TAVARES,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TENENTE PORTELA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TERRA DE AREIA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TEUTONIA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TIRADENTES DO SUL,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TORRES,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRAMANDAI,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRES CACHOEIRAS,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRES COROAS,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRES DE MAIO,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRES PALMEIRAS,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRES PASSOS,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRINDADE DO SUL,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TRIUNFO,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TUPANCIRETA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+TUPARENDI,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+URUGUAIANA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+VACARIA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+VENANCIO AIRES,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+VERA CRUZ,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+VERANOPOLIS,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+VIAMAO,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+VILA NOVA DO SUL,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
+XANGRI-LA,,desconhecido,,,nao_encontrado,pesquisa não realizada: limite de buscas web esgotado e leismunicipais.com.br/buscadorncm.com.br inacessíveis
